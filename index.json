@@ -2,9 +2,149 @@
  "part": 4,
  "repo": "gba-roms-cn-04",
  "totalParts": 8,
- "count": 129,
- "totalBytes": 911962556,
+ "count": 143,
+ "totalBytes": 1005683710,
  "games": [
+  {
+   "id": "kirby-the-amazing-mirror",
+   "title": "星之卡比 镜之大迷宫",
+   "file": "kirby-the-amazing-mirror.zip",
+   "sortOrder": 13,
+   "sha256": "b3f8d9c1403a6124d537ebe65fb7f2f554c291701d36ae64629c72e1fd15fe16",
+   "size": 16777216,
+   "zipSize": 5831716,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-110235-f07b13a21f96.webp"
+  },
+  {
+   "id": "super-robot-wars-original-generation-2",
+   "title": "超级机器人大战OG2",
+   "file": "super-robot-wars-original-generation-2.zip",
+   "sortOrder": 36,
+   "sha256": "0bcfd028b4f5c717abce64eebec64a7d623398793f52ea0f8200391948a0501f",
+   "size": 18086272,
+   "zipSize": 9814775,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111334-4b48cd64cd8e.jpg"
+  },
+  {
+   "id": "advance-wars-2-black-hole-rising",
+   "title": "高级战争2：黑洞崛起",
+   "file": "advance-wars-2-black-hole-rising.zip",
+   "sortOrder": 44,
+   "sha256": "2c16a2713d5d47ea7e24407feb2d72b5896e8bc05430015ca2f152ed90264300",
+   "size": 8388608,
+   "zipSize": 4256438,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111830-fa955eeb31f1.jpg"
+  },
+  {
+   "id": "gyakuten-saiban",
+   "title": "逆转裁判",
+   "file": "gyakuten-saiban.zip",
+   "sortOrder": 80,
+   "sha256": "6f042967510013c9bf2181f79dc1af722b7c58236f31c54a025bf4b3b869e88f",
+   "size": 9382468,
+   "zipSize": 4487218,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-114131-0395dbb89c44.jpg"
+  },
+  {
+   "id": "pokemon-run-and-bun",
+   "title": "宝可梦 Run and Bun",
+   "file": "pokemon-run-and-bun.zip",
+   "sortOrder": 100,
+   "sha256": "b7827b1a777761234b2e524816253537896d6fb767260495a1cd88f8b2d84023",
+   "size": 33554432,
+   "zipSize": 15135376,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-135431-1959693698ae.png"
+  },
+  {
+   "id": "pokemon-flora-sky-main-version",
+   "title": "宝可梦：花之天空 主版本",
+   "file": "pokemon-flora-sky-main-version.zip",
+   "sortOrder": 110,
+   "sha256": "94674a62b8e8ded89456d554148d11f40a9956dd786dcbf4b82956bda78aa4ae",
+   "size": 33554432,
+   "zipSize": 9287248,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115522-1bfff1308c86.jpg"
+  },
+  {
+   "id": "boktai-2-solar-boy-django",
+   "title": "我们的太阳2：太阳少年强格",
+   "file": "boktai-2-solar-boy-django.zip",
+   "sortOrder": 128,
+   "sha256": "2931ec4b8aed3f87ab684da60feadfaf8fbce212a3a3357aaf40d6d5172eedac",
+   "size": 16777216,
+   "zipSize": 7758870,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-120612-0672e6075ceb.jpg"
+  },
+  {
+   "id": "hikaru-no-go",
+   "title": "棋魂",
+   "file": "hikaru-no-go.zip",
+   "sortOrder": 159,
+   "sha256": "8cf502c12779c6860f5d355b5a134cea3863dcc8674468400665712e8a554137",
+   "size": 8596768,
+   "zipSize": 2980233,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-103842-27c5624135db.png"
+  },
+  {
+   "id": "mario-kart-super-circuit",
+   "title": "马里奥赛车：超级巡回赛",
+   "file": "mario-kart-super-circuit.zip",
+   "sortOrder": 162,
+   "sha256": "f1b1e61fe7bf1306f83ef460ce9a40ba9446b6f7f3c28a0f2c81137eb36c133f",
+   "size": 4194304,
+   "zipSize": 2364304,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-103948-a7875b4d3f9f.png"
+  },
+  {
+   "id": "pokemon-order-and-chaos",
+   "title": "宝可梦：秩序与混沌",
+   "file": "pokemon-order-and-chaos.zip",
+   "sortOrder": 176,
+   "sha256": "72b402c81e6bf532298bd6cf0b981bb40fe7969c58ebfc98901691a4d16e5b5a",
+   "size": 16777216,
+   "zipSize": 5514725,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105102-5d0232324f1b.webp"
+  },
+  {
+   "id": "pokemon-dark-rising",
+   "title": "宝可梦：黑暗崛起",
+   "file": "pokemon-dark-rising.zip",
+   "sortOrder": 180,
+   "sha256": "712697aba9a0f2401bc0fb8677caa69d9d21beee26c7d9920226e52f02f76a4e",
+   "size": 16777216,
+   "zipSize": 6586924,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105555-cc0deca19523.webp"
+  },
+  {
+   "id": "megaman-zero-3",
+   "title": "洛克人Zero 3",
+   "file": "megaman-zero-3.zip",
+   "sortOrder": 191,
+   "sha256": "067f420fbd4aabc1ccc11adce410ee10c89aae5b9a7473e29b9b45a4ef2b8b0d",
+   "size": 8388608,
+   "zipSize": 4848971,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110113-83b07715bbaf.webp"
+  },
+  {
+   "id": "mario-golf-advance-tour",
+   "title": "马力欧高尔夫：GBA巡回赛",
+   "file": "mario-golf-advance-tour.zip",
+   "sortOrder": 206,
+   "sha256": "f58b827e5b1d2ccbd1cb5eab81d38a3dc6716f0ff6c2591475bb06a862bffc0f",
+   "size": 16777216,
+   "zipSize": 12066382,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111140-eb2efba84d5e.webp"
+  },
+  {
+   "id": "onimusha-tactics",
+   "title": "鬼武者战略版",
+   "file": "onimusha-tactics.zip",
+   "sortOrder": 209,
+   "sha256": "ded6f9ab2cab130088ee3fe3c8507bb3192ea1150a3cb236a89e1f37e0a10a44",
+   "size": 8388608,
+   "zipSize": 2787974,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111357-019dc8597daf.webp"
+  },
   {
    "id": "wang-qiu-wang-zi-2003-bing-lan-ban",
    "title": "网球王子2003冰蓝版（Kiny简体汉化版）",
